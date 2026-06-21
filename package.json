@@ -1,0 +1,16 @@
+{
+  "name": "finance-bot-vercel",
+  "version": "1.0.0",
+  "description": "Telegram Finance Bot - Vercel Serverless Functions + Google Sheets API (gratis, tanpa database berbayar)",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "dependencies": {
+    "axios": "^1.7.7",
+    "googleapis": "^144.0.0"
+  }
+}
